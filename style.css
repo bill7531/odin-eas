@@ -1,0 +1,34 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    margin: 0px;
+}
+
+.column{
+    display: flex;
+    justify-content: center;
+}
+
+button{
+    border: none;
+    background-color:lightgreen;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.pixel{
+    border: 1px, solid, black;
+    flex-basis: auto;
+}
+
